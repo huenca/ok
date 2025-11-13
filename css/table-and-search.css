@@ -1,0 +1,116 @@
+/*
+ * =============================================
+ * TABLE, SEARCH, & PAGINATION STYLES
+ * =============================================
+ */
+
+/* --- Table Controls (Search, Filters, etc.) --- */
+.table-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    flex-wrap: wrap; /* Allow items to wrap */
+    gap: 10px; /* Space between wrapped items */
+}
+
+.search-section {
+    display: flex;
+    align-items: center;
+    flex-grow: 1; /* Allow search section to grow */
+}
+
+.search-input {
+    padding: 6px 10px;
+    border: 1px solid #ced4da;
+    border-radius: 3px;
+    font-size: 14px;
+    margin-left: 5px;
+    flex-grow: 1; /* Allow input to grow */
+}
+
+/* --- Show Entries Dropdown --- */
+.show-entries {
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.show-entries select {
+    padding: 4px;
+    margin: 0 5px;
+    border: 1px solid #ced4da;
+    border-radius: 3px;
+}
+
+/* --- Responsive Table Wrapper --- */
+.table-responsive-wrapper {
+    overflow-x: auto; /* Enable horizontal scrolling for tables */
+    -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
+}
+
+/* --- General Table Styling --- */
+table {
+    width: 100%;
+    min-width: 600px; /* Ensure table doesn't shrink too much */
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+table thead th {
+    border-bottom: 2px solid #dee2e6;
+    padding: 10px;
+    text-align: left;
+    font-weight: bold;
+    font-size: 14px;
+    color: #495057;
+    white-space: nowrap; /* Prevent header text from wrapping */
+}
+
+table tbody tr {
+    border-bottom: 1px solid #e9ecef;
+}
+
+table tbody td {
+    padding: 10px;
+    font-size: 14px;
+    white-space: nowrap; /* Prevent cell content from wrapping */
+}
+.table-footer {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    margin-top: 15px; 
+    padding-top: 10px; 
+    margin-top: auto; /* Push the footer to the bottom of the flex container */
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 768px) {
+    .table-controls {
+        flex-direction: column; /* Stack controls on smaller screens */
+        align-items: flex-start;
+    }
+    .search-section {
+        width: 100%; /* Take full width */
+    }
+    .search-input {
+        margin-left: 0;
+    }
+    .show-entries {
+        width: 100%;
+        text-align: left;
+    }
+    .show-entries select {
+        margin-left: 0;
+    }
+}
+@media (max-width: 576px) {
+    table thead th, table tbody td {
+        font-size: 12px; /* Smaller font for very small screens */
+        padding: 8px;
+    }
+    .search-input {
+        padding: 6px 8px;
+        font-size: 12px;
+    }
+}

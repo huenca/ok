@@ -1,0 +1,187 @@
+/* 
+ * =============================================
+ * SIDEBAR STYLES
+ * Extracted from Admin.css
+ * =============================================
+ */
+
+/* --- Root Variables for Sidebar --- */
+:root {
+    --sidebar-width: 250px;
+    --sidebar-bg-color: #293c4e;
+    --menu-item-color: #e0e0e0;
+    --active-bg-color: #beffff;
+    --active-border-color: rgb(116, 234, 255);
+    --arrow-color: #ccc;
+}
+
+/* --- Sidebar Container --- */
+.sidebar {
+    width: var(--sidebar-width);
+    background: linear-gradient(to bottom, #293c4e, #2e9f95);;
+    color: var(--menu-item-color);
+    position: fixed;
+    height: 100%;
+    overflow-y: auto;
+    left: 0;
+    flex-shrink: 0;
+    top: 0;
+    z-index: 5;
+}
+
+
+
+/* --- Sidebar Logo --- */
+.sidebar-logo {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-logo a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+}
+
+.sidebar-logo img {
+    height: 35px; /* Reduced logo height */
+    margin-right: 10px;
+}
+
+.sidebar-logo span {
+    margin-bottom: 0;
+    font-size: 1.5rem; /* Reduced font size */
+    letter-spacing: 0.5px;
+    margin-left: 0;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 1000;
+    text-transform: uppercase;
+    text-shadow: -2px -2px 2px rgba(0, 0, 0, 0.9),
+        -1px -1px 1px rgba(0, 0, 0, 0.8),
+        1px 1px 0 rgba(0, 0, 0, 0.25),
+        2px 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+/* --- Menu Structure --- */
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.menu-item {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.menu-item a {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: var(--menu-item-color);
+    font-size: 1rem;
+    transition: background-color 0.2s;
+    position: relative;
+}
+
+.menu-item a i:first-child {
+    margin-right: 15px;
+    width: 20px;
+    text-align: center;
+}
+
+/* --- Menu Item States --- */
+.menu-item:not(.active):hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.menu-item.active {
+    background-color: #293c4e;
+    border-left: 5px solid var(--active-border-color);
+    padding-left: calc(20px - 5px);
+}
+
+.menu-item.active a {
+    background-color: var(--active-bg-color);
+    color: #293c4e;
+    font-weight: bold;
+}
+
+/* --- Submenu --- */
+.submenu {
+    display: none;
+    list-style: none;
+    padding-left: 20px;
+    background-color: var(--active-bg-color);
+}
+
+.menu-item.has-submenu.active .submenu {
+    display: block;
+}
+
+.submenu li a {
+    padding: 10px 15px;
+    color: #333; /* Set text color for submenu items for readability */
+    font-size: 0.9em;
+    transition: all 0.3s ease;
+}
+
+.submenu li a:hover {
+    background-color: #9bcdfb8b;
+}
+
+.submenu-arrow {
+    position: absolute;
+    right: 20px;
+    color: var(--arrow-color);
+    font-size: 0.7rem;
+    transition: transform 0.2s;
+}
+
+/* 
+ * =============================================
+ * RESPONSIVE SIDEBAR STYLES
+ * =============================================
+ */
+
+/* --- Sidebar Toggle Button (for top-navbar) --- */
+.sidebar-toggle-button {
+    display: none; /* Hidden by default on larger screens */
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+/* --- Media Query for Mobile/Tablet View --- */
+@media (max-width: 768px) {
+    .sidebar {
+        transform: translateX(-100%); /* Hide sidebar off-screen */
+        transition: transform 0.3s ease-in-out;
+        z-index: 1000; /* Ensure sidebar is on top of content */
+    }
+
+    .sidebar.show {
+        transform: translateX(0); /* Show sidebar */
+    }
+
+    .sidebar-toggle-button {
+        display: block; /* Show the hamburger button */
+    }
+
+    /* Adjust main content area to take full width */
+    .content {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .top-navbar .back-button {
+        display: none; /* Hide the regular back button to avoid clutter */
+    }
+}
+

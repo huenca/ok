@@ -1,0 +1,94 @@
+/* Styles for view-suggestion.php to match student page container style */
+.view-suggestion .card-header {
+    display: block; /* Override flex to stack items */
+    text-align: center; /* Center the title and author */
+}
+
+.view-suggestion .card-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.25rem; /* Larger font size for the title */
+    font-weight: 700;
+}
+
+.view-suggestion .book-author {
+    color: #6c757d;
+    font-size: 1rem;
+    font-style: italic;
+}
+
+.suggestion-item {
+    display: flex;
+    position: relative; /* Needed for the pseudo-element border */
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    margin-bottom: 1rem; /* Reduced bottom margin */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.04);
+    transition: all 0.2s ease-in-out;
+    padding-left: 15px; /* Space for the colored border */
+}
+
+.suggestion-item:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 5px;
+    background-color: #87c4b8; /* Using a theme color */
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.suggestion-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+    border-bottom: 1px solid #f1f3f5;
+}
+
+.recommender-name {
+    font-weight: 600; /* Bolder name */
+    color: #293c4e; /* Darker, more professional color */
+    font-size: 1em;
+}
+
+.recommender-role {
+    font-size: 0.9em;
+    color: #495057;
+    background-color: #e9ecef;
+    padding: 3px 8px;
+    border-radius: 4px; /* Sharper radius */
+}
+
+.suggestion-date {
+    margin-left: auto;
+    font-size: 0.9em;
+    color: #6c757d;
+    padding-left: 10px;
+}
+
+.suggestion-body {
+    padding: 15px;
+    line-height: 1.6;
+    color: #343a40; /* Slightly darker text for better readability */
+}
+
+.suggestion-body p {
+    margin: 0;
+}
+
+.btn-delete-small {
+    background-color: transparent;
+    border: none;
+    color: #868e96; /* Softer color */
+    cursor: pointer;
+    padding: 0 5px;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+}
+
+.btn-delete-small:hover {
+    color: #dc3545; /* Highlight on hover */
+}

@@ -1,0 +1,123 @@
+/* --- CARD GENERAL STYLE --- */
+.card {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex; /* Make card a flex container */
+    flex-direction: column; /* Stack children vertically */
+    height: 100%; 
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* --- CARD HEADER --- */
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0f2f5;
+    margin-bottom: 15px;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin: 0;
+}
+
+/* --- CARD BODY --- */
+.card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    flex-grow: 1; /* Allow the body to grow and fill the card's height */
+}
+
+/* --- ACTIVITY LIST (Inside "My Recent Borrows") --- */
+.activity-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.activity-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f2f5;
+    transition: background-color 0.2s ease, padding-left 0.2s ease;
+}
+
+.activity-list li:last-child {
+    border-bottom: none;
+}
+
+.activity-list li:hover {
+    background-color: #f9fafb;
+    border-radius: 6px;
+    padding-left: 6px;
+}
+
+/* --- TEXT STYLING --- */
+.activity-title {
+    font-weight: 500;
+    font-size: 1rem;
+    color: #343a40;
+    display: block;
+}
+
+.activity-meta {
+    font-size: 0.875rem;
+    color: #6c757d;
+}
+
+/* --- RESPONSIVE GRID (for multiple cards if added later) --- */
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 768px) {
+    .card {
+        padding: 15px;
+    }
+    .card-header {
+        padding-bottom: 8px;
+        margin-bottom: 10px;
+    }
+    .card-title {
+        font-size: 1rem;
+    }
+    .card-body {
+        padding: 10px;
+    }
+    .activity-list li {
+        padding: 8px 0;
+    }
+    .activity-title {
+        font-size: 0.9rem;
+    }
+    .activity-meta {
+        font-size: 0.8rem;
+    }
+    .activity-grid {
+        grid-template-columns: 1fr; /* Stack cards in activity grid */
+    }
+}
+@media (max-width: 480px) {
+    .card {
+        padding: 10px;
+    }
+    .card-title {
+        font-size: 0.9rem;
+    }
+}

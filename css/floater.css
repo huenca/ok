@@ -1,0 +1,66 @@
+/*
+ * =============================================
+ * FLOATER (ALERT MESSAGE) STYLES
+ * =============================================
+ */
+
+.floater {
+    position: fixed;
+    top: 80px; /* Position below the top navbar */
+    right: 20px;
+    z-index: 1050; /* High z-index to appear above other content */
+    width: 100%;
+    max-width: 350px;
+}
+
+.alert {
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    font-size: 14px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    opacity: 1;
+    transition: opacity 0.5s ease-out;
+}
+
+.alert-success {
+    color: #155724;
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+}
+
+.alert-danger {
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+}
+
+/* For fade-out effect with JavaScript */
+.fade-out {
+    opacity: 0;
+}
+.floater {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background-color: #28a745; /* Success green */
+        color: white;
+        padding: 16px 24px;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        z-index: 1050;
+        opacity: 0;
+        transform: translateY(-30px);
+        transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+        visibility: hidden;
+}
+.floater.show {
+        opacity: 1;
+        transform: translateY(0);
+        visibility: visible;
+}
+    /* Styles for the error floater */
+.floater.error-floater {
+        background-color: #dc3545; /* Danger red */
+}

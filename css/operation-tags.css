@@ -1,0 +1,47 @@
+/*
+ * =============================================
+ * OPERATION & STATUS TAG STYLES
+ * Extracted from Admin.css
+ * =============================================
+ */
+
+/* --- Base Tag Styles --- */
+.operation-tag,
+.book-status {
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+}
+
+/* --- Operation Tag Specific Colors --- */
+.operation-tag.borrowed {
+    background-color: #007bff; /* Blue */
+}
+.operation-tag.returned {
+    background-color: #28a745; /* Green */
+}
+.operation-tag.late-returns {
+    background-color: #f48258; /* Orange-Red for late returns */
+}
+.operation-tag.damaged {
+    background-color: #dc3545; /* Red */
+}
+.operation-tag.overdue {
+    background-color: #ee6f00; /* Orange */
+    color: #212529;
+}
+.operation-tag[class*=" lost"] {
+    background-color: #ffc107; /* Yellow */
+    color: #212529;
+}
+
+/* --- Book Status Tag Specific Colors --- */
+.book-status.available {
+    background-color: #28a745; /* Green */
+}
+.book-status.unavailable {
+    background-color: #dc3545; /* Red */
+}

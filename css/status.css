@@ -1,0 +1,41 @@
+/*
+ * =============================================
+ * GLOBAL STATUS TAG STYLES
+ * =============================================
+ */
+
+/* --- General Status Tag Styling --- */
+.status-active,.status-tag.paid,.status-tag.unpaid,
+.status-pending,
+.status-suspended,
+.status-inactive {
+    padding: 0.35em 0.8em;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: white;
+    display: inline-block;
+}
+
+.status-active { background-color: #28a745; } /* Green */
+.status-pending { background-color: #ffc107; color: #212529; } /* Yellow/Orange */
+.status-suspended { background-color: #dc3545; } /* Red */
+.status-inactive { background-color: #dc3545; } /* Red */
+.status-tag.paid { 
+    background-color: #28a745; /* Green */
+} 
+
+.status-tag.unpaid { 
+    background-color: #dc3545; /* Red */
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 480px) {
+    .status-active, .status-tag.paid, .status-tag.unpaid,
+    .status-pending, .status-suspended, .status-inactive {
+        font-size: 0.65rem; /* Smaller font for very small screens */
+        padding: 0.25em 0.6em;
+    }
+}

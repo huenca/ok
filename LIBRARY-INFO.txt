@@ -1,0 +1,17 @@
+Database Name: "db.sql"
+SQL Name: "db.sql"
+
+Issues:
+-Log in from admin/staff/student are still not linked to admin/staff/student pages. Under Development
+-Functionalities and database are still under development
+-Dashboard still under development
+
+
+STUDENT PAGE LINK:
+http://localhost/GitHub/ACCLATAN/student-page/MY%20PROFILE/view-profile.php
+
+ADMIN PAGE LINK:
+http://localhost/GitHub/ACCLATAN/admin-page/LIBRARIANS/add-librarian.php
+
+STAFF PAGE LINK:
+http://localhost/GitHub/ACCLATAN/staff-page/STUDENTS/add-student.php

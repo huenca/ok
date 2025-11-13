@@ -1,0 +1,36 @@
+/*
+ * =============================================
+ * GLOBAL BUTTON STYLES
+ * =============================================
+ */
+
+/* --- Action Buttons (Update, Delete, View, etc.) --- */
+.btn-action,.btn-reject,.btn-approve, .btn-reject {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-right: 5px;
+    color: white;
+    text-decoration: none; /* Removes underline from <a> tags styled as buttons */
+    display: inline-block;
+    text-align: center;
+    transition: opacity 0.2s ease;
+}
+
+.btn-action.update { background-color: #38b6ff; } /* Green */
+.btn-action.delete { background-color: #dc353b; } /* Red */
+.btn-action.view   { background-color: #17a2b8; } /* Blue/Cyan */
+.btn-action.borrow { background-color: #007bff; } /* Primary Blue */
+.btn-action.pay {
+    background-color: #3b7896; /* Red */
+}
+.btn-action:hover {
+    opacity: 0.85;
+}
+
+.btn-action.get-receipt { background-color: #28a745; } /* Green */
+.btn-approve     { background-color: #28a745; } /* Green */
+.btn-reject      { background-color: #dc3545; } /* Red */

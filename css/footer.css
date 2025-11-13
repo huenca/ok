@@ -1,0 +1,19 @@
+/*
+ * =============================================
+ * FOOTER STYLES
+ * Extracted from Admin.css
+ * =============================================
+ */
+
+.admin-footer {
+    background: linear-gradient(to left, #293c4e, #2e9f95);;
+    padding: 15px 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #ffffff;
+    margin-top: auto; /* Pushes the footer to the bottom in a flex container */
+    width: 100%;
+    box-sizing: border-box;
+    text-shadow: rgb(48, 47, 47) 1px 1px 1px;
+    position: relative;
+}
